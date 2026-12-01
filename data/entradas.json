@@ -95,5 +95,16 @@
     "div": null,
     "ts": "2026-11-13T18:17:25.320Z",
     "autor": "JA"
+  },
+  {
+    "id": "AVI-02",
+    "t": "aviso",
+    "f": "2026-11-30",
+    "ti": "¡Cambios en la interface!",
+    "rs": "Estamos realizando algunos cambios de diseño e interface en el sistema.",
+    "x": "Es probable que notes algunos cambios de interfaz y diseño en el sistema, esto esto debido a que estamos colocado nuestro modelo \"Genesys\" a algunas divisiones. Es importante este cambio, ya que nos estamos preparando y desarrollando para lanzar \"Urim IA\" para todos nuestros usuarios.\n\nLos mantendremos informados, gracias a todos y a todas.",
+    "comp": [],
+    "div": null,
+    "ts": "2026-12-01T00:37:46.058Z"
   }
 ]
